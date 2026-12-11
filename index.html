@@ -2797,7 +2797,7 @@ Look back before you look forward. Thanksgiving is the bridge between where you'
         const { error } = await supabase.functions.invoke("delete-account");
         if (error) {
           writeQueue.unfreeze();
-          setDangerError("Couldn't delete your account. Please try again, or email nick@rochesterchristian.church and we'll do it for you.");
+          setDangerError("Couldn't delete your account. Please try again, or email support@hodgepodgebible.com and we'll do it for you.");
           setDangerBusy(false);
           return;
         }
